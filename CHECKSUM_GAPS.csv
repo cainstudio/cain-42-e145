@@ -1,0 +1,12 @@
+list,listed_file,listed_sha256,finding,public_copy_repository,public_copy_path,in_private_archive
+baseline_manifest.json,AGENTS.md,cd1d8b8e93ed99a01882e2f9dd38298f2fd3024ec8c93c80ea15fcd81676af4d,no public copy,,,yes
+baseline_manifest.json,artifacts/e144-organism/E144_MATH.json,007baa23b72ed2b25e5212eccfd6a828a1b99dee16ca8707724844ff999fd859,public copy in another repository,cain-42-e100-199,e144/organism/E144_MATH.json,no
+baseline_manifest.json,artifacts/e144-organism/E144_ORGANISM.json,fefc51fa90478a1863c135e888153041e1e46a24bd335f329bcb2046d01dd8df,public copy in another repository,cain-42-e100-199,e144/organism/E144_ORGANISM.json,no
+baseline_manifest.json,artifacts/e144-organism/verify_e144_math.py,c4d43be94fdd962af334df238268bc64a042716c0d0f1506b184745255b57411,public copy in another repository,cain-42-e100-199,e144/organism/verify_e144_math.py,no
+baseline_manifest.json,artifacts/e144-organism/verify_e144_organism.py,aa89566ad631b9830c83094489db7c1913aba1462815239d3b14c6af3f2e8ebc,public copy in another repository,cain-42-e100-199,e144/organism/verify_e144_organism.py,no
+baseline_manifest.json,docs/evolution/E143_PREREGISTRATION.md,2e08ad5e3ed9e264a5d8cc7ee9216617b5c355652986244b3f79b9f4f1d8a0d5,public copy in another repository,cain-42-e100-199,e143/interim/E143_PREREGISTRATION.md,no
+baseline_manifest.json,docs/evolution/E144_PREREGISTRATION.md,e0e6f250b087684f9d9c07495f2089ae20e82d7f31cf51c8408b38a84c87c55a,no public copy,,,yes
+baseline_manifest.json,scripts/evolution142/verify_e142_offline.py,14d09af42ad934d08a453cafa1920e85af4c6cfd5785c36bc038180ee6fcc2cb,public copy in another repository,cain-42-e100-199,e142/verify_e142_offline.py,no
+baseline_manifest.json,scripts/evolution143/verify_e143_offline.py,3f47bcce4915e50d7f03c85ee63a6c64838dfd60ab42c706422a550f932cbb6e,public copy in another repository,cain-42-e100-199,e143/interim/verify_e143_offline.py,no
+baseline_manifest.json,scripts/evolution144/verify_e144_offline.py,86ba4e675cc33c4f03661b93af778253fa19e4e6187ed8261c48b5383874b1e2,public copy in another repository,cain-42-e100-199,e144/verify_e144_offline.py,no
+baseline_manifest.json,scripts/unified_apex/e141/verify_e141_offline.py,7140b68d4475fd914cff341562ce7467e7446164331c93c7c02e51191da6151d,public copy in another repository,cain-42-rsi-unsealed-evidence,bundles/e141-continuous-research-engine-2026-11-22/verify_e141_offline.py,no
