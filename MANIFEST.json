@@ -6,7 +6,7 @@
   "gates.json": "eae6e425ef13ac134bb5380899e4b87ddbca4629732e954f85ed55d70ad12117",
   "baseline_manifest.json": "11d28402de23bd15e7ad6db29f58c2cf39dc6b9a6f56042cdadd850dbe522dd6",
   "public_surface_inventory.json": "1d822b25751fca6629b997d1ddad146fa8393513db0b92292cbf28913651ee3d",
-  "MANIFEST.json": "2229417a9115925b1a479a07925bcfa668562fbb6769a5bd5da1a7a905d35799",
+  "MANIFEST.original.json": "2229417a9115925b1a479a07925bcfa668562fbb6769a5bd5da1a7a905d35799",
   "evaluator_pubkey.txt": "519a1146b4ab4aee1f78f471b23c395db8c7a461f1d23944372293122241d7f4",
   "experiment_registry.json": "e06a780938d08b58b600534fd6c1f16f08da225e8a73590972d9a5431013458c",
   "resource_capacity.json": "d1e8e32515866477d590774f185f5fedb73c7e24a4806a6c25642ecea965420b",
